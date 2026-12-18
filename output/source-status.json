@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:53:53.595532+00:00",
+  "generated_at": "2026-12-18T12:43:10.864921+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1984,
-      "added": 920
+      "received": 1985,
+      "added": 922
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -34,8 +34,8 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 420,
-      "added": 318
+      "received": 380,
+      "added": 307
     },
     {
       "name": "anaer/Sub",
@@ -55,8 +55,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 229,
-      "added": 1
+      "received": 260,
+      "added": 0
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -70,7 +70,7 @@
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
       "received": 225,
-      "added": 32
+      "added": 33
     }
   ]
 }
