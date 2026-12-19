@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:25:20.404661+00:00",
+  "generated_at": "2026-12-19T21:57:19.442798+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -69,8 +69,8 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 255,
-      "added": 0
+      "received": 291,
+      "added": 26
     }
   ]
 }
