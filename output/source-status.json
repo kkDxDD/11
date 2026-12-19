@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:15:08.634755+00:00",
+  "generated_at": "2026-12-19T15:51:46.527607+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -41,29 +41,29 @@
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 2514,
-      "added": 2407
+      "received": 1796,
+      "added": 1777
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
       "received": 30,
-      "added": 16
+      "added": 20
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
       "received": 237,
-      "added": 32
+      "added": 36
     },
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "added": 3132
+      "added": 3131
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
