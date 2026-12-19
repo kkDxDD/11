@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:28:49.867421+00:00",
+  "generated_at": "2026-12-19T23:55:32.729269+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -55,8 +55,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 253,
-      "added": 46
+      "received": 273,
+      "added": 59
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -70,7 +70,7 @@
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
       "received": 291,
-      "added": 26
+      "added": 22
     }
   ]
 }
