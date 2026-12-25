@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:55:13.472513+00:00",
+  "generated_at": "2026-12-25T02:45:19.675090+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1991,
-      "added": 954
+      "received": 1993,
+      "added": 963
     },
     {
       "name": "awesome-vpn/awesome-vpn",
