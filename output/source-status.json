@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:28:08.614733+00:00",
+  "generated_at": "2026-12-26T23:01:41.034084+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -19,30 +19,28 @@
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
-      "ok": true,
-      "received": 46,
-      "added": 38
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "vxiaov/free_proxies",
       "url": "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
-      "ok": true,
-      "received": 28,
-      "added": 28
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "received": 554,
-      "added": 502
+      "added": 505
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 269,
-      "added": 257
+      "added": 269
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -61,16 +59,14 @@
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
-      "ok": true,
-      "received": 3646,
-      "added": 3154
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
-      "ok": true,
-      "received": 210,
-      "added": 3
+      "ok": false,
+      "error": "HTTP Error 503: Backend.max_conn reached"
     }
   ]
 }
