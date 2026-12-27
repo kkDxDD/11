@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:17:54.305545+00:00",
+  "generated_at": "2026-12-27T03:18:14.485970+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -35,7 +35,7 @@
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "received": 598,
-      "added": 551
+      "added": 550
     },
     {
       "name": "anaer/Sub",
