@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:19:10.308250+00:00",
+  "generated_at": "2026-12-27T17:03:16.742851+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -41,8 +41,8 @@
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 269,
-      "added": 257
+      "received": 228,
+      "added": 163
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -63,7 +63,7 @@
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "added": 3154
+      "added": 3163
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
