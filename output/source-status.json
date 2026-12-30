@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:20:47.146428+00:00",
+  "generated_at": "2026-12-30T07:42:18.103104+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -70,7 +70,7 @@
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
       "received": 189,
-      "added": 0
+      "added": 7
     }
   ]
 }
