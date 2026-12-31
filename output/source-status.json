@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:21:38.881529+00:00",
+  "generated_at": "2026-12-31T18:08:37.640900+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -41,8 +41,8 @@
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 1901,
-      "added": 1821
+      "received": 1869,
+      "added": 1784
     },
     {
       "name": "ermaozi01/free_clash_vpn",
