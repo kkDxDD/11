@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:09:50.833781+00:00",
+  "generated_at": "2026-12-31T21:49:22.860442+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -55,22 +55,22 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 161,
-      "added": 3
+      "received": 166,
+      "added": 11
     },
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "added": 3155
+      "added": 3153
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
       "received": 162,
-      "added": 1
+      "added": 0
     }
   ]
 }
